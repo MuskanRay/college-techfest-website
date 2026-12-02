@@ -1,0 +1,162 @@
+:root {
+  --navy: #202a5a;
+  --blue: #5265d8;
+  --light-blue: #a9e8ff;
+  --text: #20243a;
+  --muted: #555d75;
+  --background: #f5f7ff;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+  color: var(--text);
+  background: var(--background);
+}
+
+.site-header {
+  padding: 18px 7%;
+  background: var(--navy);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.logo {
+  color: #fff;
+  text-decoration: none;
+  font-size: 1.35rem;
+  font-weight: 700;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 0.95rem;
+}
+
+nav a:hover,
+nav a:focus {
+  color: var(--light-blue);
+  text-decoration: underline;
+}
+
+main {
+  min-height: 68vh;
+  display: grid;
+  place-items: center;
+  padding: 60px 7%;
+  text-align: center;
+  background: linear-gradient(135deg, #edf0ff, #e5fbff);
+}
+
+.welcome {
+  max-width: 760px;
+}
+
+.eyebrow {
+  margin-bottom: 14px;
+  color: var(--blue);
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.welcome h1 {
+  margin-bottom: 18px;
+  color: var(--navy);
+  font-size: clamp(2.2rem, 6vw, 4rem);
+  line-height: 1.15;
+}
+
+.intro {
+  max-width: 620px;
+  margin: 0 auto 28px;
+  color: var(--muted);
+  font-size: 1.1rem;
+}
+
+.button {
+  display: inline-block;
+  padding: 12px 24px;
+  border-radius: 6px;
+  background: var(--blue);
+  color: #fff;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.button:hover,
+.button:focus {
+  background: #394bb8;
+  transform: translateY(-2px);
+}
+
+.placeholder-section {
+  padding: 48px 7%;
+  text-align: center;
+  background: #fff;
+}
+
+.placeholder-section h2 {
+  margin-bottom: 8px;
+  color: var(--navy);
+}
+
+.placeholder-section p {
+  color: var(--muted);
+}
+
+.alternate {
+  background: #edf0ff;
+}
+
+footer {
+  padding: 20px 7%;
+  background: var(--navy);
+  color: #fff;
+  text-align: center;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 600px) {
+  .site-header {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  nav {
+    justify-content: center;
+    gap: 12px 18px;
+  }
+
+  main {
+    min-height: 62vh;
+    padding: 48px 6%;
+  }
+
+  .intro {
+    font-size: 1rem;
+  }
+}
